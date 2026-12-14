@@ -4,7 +4,7 @@ class SoundManager {
   private ctx: AudioContext | null = null;
   private sfxEnabled: boolean = true;
   private bgmEnabled: boolean = true;
-  private masterVolume: number = 0.4;
+  private masterVolume: number = 0.25;
   private bgmAudio: HTMLAudioElement | null = null;
   private isBgmPlaying: boolean = false;
   private currentTrack: 'adventure' | 'cozy' = 'adventure';
