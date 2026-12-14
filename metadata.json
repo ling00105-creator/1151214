@@ -1,0 +1,8 @@
+{
+  "name": "(修改) Tax Quest Adventure - 可愛稅務大冒險",
+  "description": "與兔子、熊、狗和納保官一同探索可愛稅務地圖，挑戰互動稅務關卡、解鎖成就與排行榜！",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
